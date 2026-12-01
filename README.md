@@ -1,26 +1,23 @@
-# Sai Ram Pendyala
+# Sai Pendyala
 
-Software Engineer at NatWest Group  
-Interested in reliability, platform engineering, and building dependable systems.
+Software Engineer · NatWest Group  
+Reliability · Platform Engineering · Backend Systems
 
-I like learning by building, exploring how systems behave, and making them easier to operate.
-
----
-
-### Areas of interest
-
-**Reliability & Operations** · SRE · Observability · Incident Response
-
-**Infrastructure** · Linux · AWS · Terraform · Docker · Kubernetes
-
-**Development** · Python · Backend APIs · Automation
+I’m interested in how systems behave, how they fail, and how to make them more dependable.
 
 ---
 
-### Currently learning
+**Reliability & Operations**  
+SRE · Observability · Incident Response
 
-AWS · Terraform · Kubernetes · Practical SRE
+**Infrastructure**  
+Linux · AWS · Terraform · Docker · Kubernetes
+
+**Development**  
+Python · Backend APIs · Automation
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/sai-ram-pendyala) · [GitHub](https://github.com/sai-pendyala)
+*Exploring AWS, Terraform, Kubernetes, and practical SRE.*
+
+[LinkedIn ↗](https://www.linkedin.com/in/sai-pendyala/)
